@@ -297,29 +297,6 @@ enclave-ai/
 
 ---
 
-## 🛣️ Roadmap
-
-**Build timeline (6–8 week MVP)**
-
-- [x] **Week 1:** Docker, Ollama + model, FastAPI skeleton
-- [ ] **Week 2:** Document ingestion + OCR pipeline
-- [ ] **Week 3:** ChromaDB indexing, RAG retrieval, citations
-- [ ] **Week 4:** Agent orchestrator + 1–2 tools
-- [ ] **Week 5:** Frontend dashboard (upload, chat, sources)
-- [ ] **Week 6:** Audit logging + DOCX/PDF generator
-- [ ] **Week 7:** Integration tests, offline/no-egress verification, rehearsal
-- [ ] **Week 8:** Buffer + mentor demo
-
-**Beyond the MVP**
-
-- [ ] Multi-tenant RBAC, SSO / LDAP
-- [ ] Kubernetes / multi-node scaling
-- [ ] Fine-tuning custom models
-- [ ] Audio / video understanding
-- [ ] Compliance work (ISO 27001, SOC 2)
-
----
-
 ## 💰 Cost
 
 | Category | Cost |
